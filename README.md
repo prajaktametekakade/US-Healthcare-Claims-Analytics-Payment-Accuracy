@@ -112,3 +112,13 @@ Payment exception flags identify records for investigation and do not establish 
 ## Project Outcome
 
 The project demonstrates the application of healthcare domain knowledge, business analysis practices, data validation, KPI development, dashboard reporting and UAT in a healthcare revenue cycle management use case.
+## Project Repository Structure
+
+The project deliverables are organised into the following folders:
+
+1. **[Power BI Dashboard](./01_PowerBI_Dashboard/)** – Interactive dashboard (PBIX) and PDF export.
+2. **[Business Requirements](./02_Business_Requirements/)** – BRD, FRD, project summary and business insights.
+3. **[Data Documentation](./03_Data_Documentation/)** – Data dictionary, business rules register and synthetic dataset.
+4. **[UAT Testing](./04_UAT_Testing/)** – UAT test results and supporting evidence.
+5. **[Process Flow](./05_Process_Flow/)** – Healthcare claims lifecycle process diagram.
+6. **[Dashboard Screenshots](./06_Screenshots/)** – Screenshots of all three dashboard pages.
